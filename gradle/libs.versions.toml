@@ -40,7 +40,7 @@ dagger-runtime = { module = "com.google.dagger:dagger", version.ref = "dagger" }
 dagger-compiler = { module = "com.google.dagger:dagger-compiler", version.ref = "dagger" }
 dagger-hilt-runtime = { module = "com.google.dagger:hilt-android", version.ref = "dagger" }
 dagger-hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "dagger" }
-dagger-hilt-navigation-compose = "androidx.hilt:hilt-navigation-compose:1.0.0"
+dagger-hilt-navigation-compose = "androidx.hilt:hilt-navigation-compose:1.4.0"
 dagger-hilt-navigation-composeFactory-runtime = "net.lachlanmckee:hilt-compose-navigation-factory: 1.1.0"
 dagger-hilt-navigation-composeFactory-compiler = "net.lachlanmckee:hilt-compose-navigation-factory-compiler: 1.1.0"
 
